@@ -8,7 +8,7 @@ import { X, Menu } from 'lucide-react';
 
 const navItems = {
   '/': { name: 'home' },
-  '/about': { name: 'about' },
+  // '/about': { name: 'about' }, // re-enable once the About page is written
   '/projects': { name: 'projects' },
   // '/blog': { name: 'blog' },
 };
