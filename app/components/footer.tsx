@@ -1,7 +1,3 @@
-'use client';
-
-import { useState, useEffect } from 'react';
-
 function ArrowIcon() {
   return (
     <svg
@@ -36,11 +32,7 @@ function links_items(name: string, href: string) {
 }
 
 export default function Footer() {
-  const [currentYear, setCurrentYear] = useState('');
-
-  useEffect(() => {
-    setCurrentYear(new Date().getFullYear().toString());
-  }, []);
+  const currentYear = new Date().getFullYear();
 
   return (
     <footer className="mb-16">

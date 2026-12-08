@@ -1,4 +1,4 @@
-import WIP from '@/components/wip';
+import { ProjectsGrid } from '@/components/projects';
 import { siteMetadata } from '@/app/metadata';
 
 export const metadata = {
@@ -13,7 +13,7 @@ const ProjectPage = () => {
       <h1 className="mb-8 text-2xl font-semibold tracking-tighter mt-4">
         Projects
       </h1>
-      <WIP />
+      <ProjectsGrid />
     </section>
   );
 };
