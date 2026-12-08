@@ -8,7 +8,7 @@ import { X, Menu } from 'lucide-react';
 
 const navItems = {
   '/': { name: 'home' },
-  '/about': { name: 'about' },
+  // '/about': { name: 'about' }, // re-enable once the About page is written
   '/projects': { name: 'projects' },
   // '/blog': { name: 'blog' },
 };
@@ -22,8 +22,9 @@ export function Navbar() {
   };
 
   return (
-    <aside className="sticky top-0 z-50 bg-white dark:bg-neutral-900 border-b border-neutral-200 dark:border-neutral-800">
-      <div className="w-full max-w-7xl mx-auto">
+    <>
+      <header className="fixed inset-x-0 top-0 z-50 border-b border-neutral-200 bg-white pt-[env(safe-area-inset-top)] dark:border-neutral-800 dark:bg-neutral-900">
+        <div className="mx-auto w-[calc(100%-2rem)] max-w-xl md:px-0">
         <nav className="flex items-center justify-between px-4 py-4">
           {/* Logo */}
           <Link
@@ -86,8 +87,11 @@ export function Navbar() {
             </div>
           </div>
         )}
-      </div>
-    </aside>
+        </div>
+      </header>
+      {/* Reserve the space taken by the fixed header */}
+      <div aria-hidden className="h-[calc(73px+env(safe-area-inset-top))]" />
+    </>
   );
 }
 
