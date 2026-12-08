@@ -5,12 +5,13 @@ import fs from 'fs';
 // This route will handle all GET requests to /api/img/*
 export async function GET(
   request: NextRequest,
-  { params }: { params: { path: string[] } }
+  { params }: { params: Promise<{ path: string[] }> }
 ) {
   try {
+    const { path: segments } = await params;
     // Join all path segments to create the full image path
     // Example: /api/img/projects/portfolio.png -> app/img/projects/portfolio.png
-    const imagePath = path.join(process.cwd(), 'app', 'img', ...params.path);
+    const imagePath = path.join(process.cwd(), 'app', 'img', ...segments);
 
     // Read the image file into a buffer
     const fileBuffer = await fs.promises.readFile(imagePath);

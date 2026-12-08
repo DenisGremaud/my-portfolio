@@ -1,5 +1,12 @@
 @import 'tailwindcss';
 
+/* Class-based dark mode (next-themes) */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-accent: #3b82f6;
+}
+
 ::selection {
   background-color: #47a3f3;
   color: #fefefe;
