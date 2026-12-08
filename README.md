@@ -8,7 +8,6 @@ Personal portfolio and blog built with Next.js, MDX and Tailwind CSS.
 - Blog with MDX support and syntax highlighting
 - SEO: sitemap, robots, JSON-LD, RSS feed, dynamic OG images
 - Light/dark theming
-- Vercel Speed Insights / Web Analytics
 
 ## Development
 
