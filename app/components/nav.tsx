@@ -22,7 +22,7 @@ export function Navbar() {
   };
 
   return (
-    <aside className="sticky top-0 z-50 bg-white dark:bg-neutral-900 border-b border-neutral-200 dark:border-neutral-800">
+    <aside className="sticky top-0 z-50 bg-white dark:bg-neutral-900 border-b border-neutral-200 dark:border-neutral-800 before:absolute before:inset-x-0 before:bottom-full before:h-24 before:bg-white dark:before:bg-neutral-900">
       <div className="w-full max-w-7xl mx-auto">
         <nav className="flex items-center justify-between px-4 py-4">
           {/* Logo */}

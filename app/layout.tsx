@@ -4,12 +4,19 @@ import { GeistMono } from 'geist/font/mono';
 import { Navbar } from '@/components/nav';
 import Footer from '@/components/footer';
 import { siteMetadata } from '@/app/metadata';
-import { Metadata } from 'next/types';
+import { Metadata, Viewport } from 'next/types';
 import { Providers } from '@/components/providers';
 
 const cx = (...classes: string[]) => classes.filter(Boolean).join(' ');
 
 export const metadata: Metadata = siteMetadata;
+
+export const viewport: Viewport = {
+  themeColor: [
+    { media: '(prefers-color-scheme: light)', color: '#ffffff' },
+    { media: '(prefers-color-scheme: dark)', color: '#171717' },
+  ],
+};
 
 export default function RootLayout({
   children,
