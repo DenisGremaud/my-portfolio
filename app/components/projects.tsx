@@ -18,8 +18,8 @@ const ProjectCard: FC<ProjectCardProps> = ({
   driveUrl,
 }) => {
   return (
-    <div className="group rounded-lg border bg-backgroundLight dark:bg-backgroundDark border-neutral-200 dark:border-neutral-700 p-6 transition-all hover:border-neutral-400 dark:hover:border-neutral-500">
-      <div className="flex flex-col gap-4">
+    <div className="group h-full rounded-lg border bg-white dark:bg-neutral-900 border-neutral-200 dark:border-neutral-700 p-6 transition-all hover:border-neutral-400 dark:hover:border-neutral-500">
+      <div className="flex h-full flex-col gap-4">
         {/* Image */}
         {imageUrl && (
           <div className="relative w-full overflow-hidden rounded-lg">
@@ -31,7 +31,7 @@ const ProjectCard: FC<ProjectCardProps> = ({
           </div>
         )}
         {/* Title */}
-        <h3 className="text-2xl font-bold text-textLight dark:text-textDark">
+        <h3 className="text-2xl font-bold text-neutral-900 dark:text-neutral-100">
           {title}
         </h3>
 
@@ -53,13 +53,13 @@ const ProjectCard: FC<ProjectCardProps> = ({
         </div>
 
         {/* Links */}
-        <div className="grid grid-cols-2 gap-4 mt-2">
+        <div className="mt-auto flex flex-wrap gap-x-6 gap-y-3 pt-2">
           {githubUrl && (
             <Link
               href={githubUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-2 text-textLight dark:text-textDark hover:text-accent transition-colors"
+              className="flex items-center gap-2 whitespace-nowrap text-neutral-900 dark:text-neutral-100 hover:text-accent transition-colors"
             >
               <Code2 size={20} />
               <span>Code</span>
@@ -70,7 +70,7 @@ const ProjectCard: FC<ProjectCardProps> = ({
               href={liveUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-2 text-textLight dark:text-textDark hover:text-accent transition-colors"
+              className="flex items-center gap-2 whitespace-nowrap text-neutral-900 dark:text-neutral-100 hover:text-accent transition-colors"
             >
               <ExternalLink size={20} />
               <span>Live Demo</span>
@@ -81,7 +81,7 @@ const ProjectCard: FC<ProjectCardProps> = ({
               href={vidUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-2 text-textLight dark:text-textDark hover:text-accent transition-colors"
+              className="flex items-center gap-2 whitespace-nowrap text-neutral-900 dark:text-neutral-100 hover:text-accent transition-colors"
             >
               <FileVideo size={20} />
               <span>Video</span>
@@ -92,7 +92,7 @@ const ProjectCard: FC<ProjectCardProps> = ({
               href={driveUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-2 text-textLight dark:text-textDark hover:text-accent transition-colors"
+              className="flex items-center gap-2 whitespace-nowrap text-neutral-900 dark:text-neutral-100 hover:text-accent transition-colors"
             >
               <Files size={20} />
               <span>Files</span>
@@ -146,7 +146,7 @@ const ProjectsGrid = () => {
   ];
 
   return (
-    <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
+    <div className="grid grid-cols-1 items-stretch gap-6 mt-6 md:grid-cols-2">
       {projects.map((project) => (
         <ProjectCard key={project.title} {...project} />
       ))}
